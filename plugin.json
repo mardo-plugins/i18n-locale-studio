@@ -1,0 +1,29 @@
+{
+  "api": 1,
+  "id": "mardo.i18n-locale-studio",
+  "name": "i18n Locale Studio",
+  "description": "Audit JSON, YAML, Markdown and PO translations, preview ICU messages, sort catalogs and hand off CSV or XLIFF diffs.",
+  "version": "0.9.0",
+  "minMardo": "1.2.8",
+  "main": "main.js",
+  "scope": "editor",
+  "documents": ["*.json", "*.po", "*.yaml", "*.yml", "*.md", "*.markdown"],
+  "permissions": ["files", "clipboard", "edit"],
+  "commands": [
+    {"id": "dashboard", "title": "Locales · Inspect coverage"},
+    {"id": "issues", "title": "Locales · Browse findings"},
+    {"id": "usage", "title": "Locales · Find possibly unused source keys"},
+    {"id": "sort", "title": "Locales · Sort and normalize active catalog"},
+    {"id": "csv", "title": "Locales · Copy translator CSV diff"},
+    {"id": "xliff", "title": "Locales · Copy translator XLIFF-lite diff"},
+    {"id": "markdown", "title": "Locales · Copy Markdown report"},
+    {"id": "svg", "title": "Locales · Copy coverage SVG"},
+    {"id": "preview", "title": "Locales · Preview selected ICU message"}
+  ],
+  "settings": [
+    {"id": "expansion", "title": "Warn above this percent expansion (0 disables)", "type": "number", "default": 50},
+    {"id": "source", "title": "Source locale filename without extension", "type": "text", "default": "en"},
+    {"id": "theme", "title": "Dashboard theme", "type": "choice", "choices": ["light", "dark"], "default": "light"},
+    {"id": "identical", "title": "Count identical nonempty translations as complete", "type": "boolean", "default": false}
+  ]
+}

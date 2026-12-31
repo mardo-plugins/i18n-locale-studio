@@ -1,0 +1,13 @@
+{
+  "name": "mardo.i18n-locale-studio",
+  "version": "0.9.0",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "main": "main.js",
+  "scripts": {
+    "test": "node test/run.mjs && node test/property.test.mjs && node test/edge-cases.test.mjs && node test/workflow-parity.test.mjs && node test/critic-torture.test.mjs",
+    "test:xml": "node test/xml.mjs",
+    "test:jsc": "/System/Library/Frameworks/JavaScriptCore.framework/Versions/A/Helpers/jsc --watchdog=5000 -m test/run.mjs && /System/Library/Frameworks/JavaScriptCore.framework/Versions/A/Helpers/jsc --watchdog=5000 -m test/property.test.mjs && /System/Library/Frameworks/JavaScriptCore.framework/Versions/A/Helpers/jsc --watchdog=5000 -m test/edge-cases.test.mjs && /System/Library/Frameworks/JavaScriptCore.framework/Versions/A/Helpers/jsc --watchdog=5000 -m test/workflow-parity.test.mjs && /System/Library/Frameworks/JavaScriptCore.framework/Versions/A/Helpers/jsc --watchdog=5000 -m test/critic-torture.test.mjs"
+  }
+}
